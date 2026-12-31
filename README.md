@@ -157,14 +157,14 @@ movement as a real-time heatmap.
 </td>
 <td width="50%" valign="top">
 
-### [Python Q&amp;A Chatbot](https://github.com/avrulesyou/chatbot)
+### [Telecom churn ML analysis](https://github.com/avrulesyou/MSCS_634_Project)
 
-A hands-on conversational assistant built to explore practical Python,
-Django, and ChatterBot workflows.
+End-to-end machine learning analysis of telecom customer churn, from data
+cleaning to classification and clustering.
 
-- Python and Django
-- Terminal-first interaction
-- Structured conversational flows
+- Python and Jupyter
+- Classification and clustering models
+- Data cleaning and feature analysis
 
 </td>
 </tr>
