@@ -2,19 +2,21 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Abhishek Vishwakarma - Engineering Atlas. An original illustrated panorama for a full-stack developer building AI, data, blockchain, and product systems." src="assets/banner-light.svg" width="100%">
+  <img alt="Abhishek Vishwakarma - Engineering Atlas. An original illustrated panorama for an AI engineer building AI, data, blockchain, and product systems." src="assets/banner-light.svg" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/caption-dark.svg">
-  <img alt="A typewriter caption cycling through practical software, AI, data, blockchain, and product engineering themes." src="assets/caption-light.svg" width="100%">
+  <img alt="A typewriter caption cycling through practical software, AI engineering, blockchain, and product systems themes." src="assets/caption-light.svg" width="100%">
 </picture>
 
-**Full-stack developer · AI and data builder · blockchain and product engineering**
+**AI Engineer @ REI Systems · AI agents & LLM systems · Web3 on Ethereum, Solana & XRPL**
+
+*Views are my own.*
 
 I turn ambitious ideas into useful software: from anomaly detection and machine
 learning notebooks to Solana applications, cross-platform mobile tools, and
-full-stack web products.
+web products.
 
 **Current focus:** learning at the edge of applied AI, data engineering, and
 trustworthy decentralized systems while completing graduate computer science work.
@@ -102,6 +104,14 @@ Playful editions of the same contribution snapshot, not additional work claims.
 **Languages & UI:** Python · TypeScript · JavaScript · React · Flutter · C# · Rust ·
 **Data & platforms:** Jupyter · .NET · Node.js · Django · Docker · GitHub Actions ·
 **Emerging systems:** Solana · Ethereum · machine learning · computer vision
+
+## Live products I've built for clients
+
+- [CapsLearning](https://capslearning.org): worked on as a developer.
+- [SafetyConnect](https://www.safetyconnect.io): worked on as a developer.
+- [Kose](https://www.koseapp.com): worked on as a developer.
+- [Actable AI](https://actable.ai): worked on as a developer.
+- [Headstrt](https://headstrt.com): worked on as a developer.
 
 ## Selected work
 
@@ -209,5 +219,7 @@ from aggregate GitHub calendar data. The explorer is designed for GitHub Pages.
 
 <a href="mailto:createwithav@gmail.com"><img src="https://img.shields.io/badge/Email-createwithav%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Abhishek"></a>
 <a href="https://www.linkedin.com/in/ritetoav/"><img src="https://img.shields.io/badge/LinkedIn-ritetoav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
+<a href="https://x.com/createwithav"><img src="https://img.shields.io/badge/X-createwithav-111827?style=for-the-badge&logo=x&logoColor=white" alt="X profile"></a>
+<a href="https://abhishekvishwakarma.me"><img src="https://img.shields.io/badge/Website-abhishekvishwakarma.me-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal website"></a>
 
 </div>
