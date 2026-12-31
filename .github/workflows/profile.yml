@@ -1,6 +1,5 @@
-# Re-render the profile images daily and publish them to the `output` branch,
-# then deploy the interactive War Room (site/) to GitHub Pages.
-# The README points at raw.githubusercontent.com/<owner>/<repo>/output/<file>.svg
+# Re-render contribution images daily, publish them to the `output` branch,
+# and deploy the interactive War Room (site/) to GitHub Pages.
 name: profile
 
 on:
@@ -11,7 +10,6 @@ on:
     branches: [master]
     paths:
       - "generator/**"
-      - "assets/**"
       - "site/**"
       - "scripts/**"
       - "tests/**"

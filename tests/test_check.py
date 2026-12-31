@@ -264,7 +264,6 @@ class PreviewTests(unittest.TestCase):
         rendered = preview.offline_markdown((ROOT / "README.md").read_text(encoding="utf-8"))
         content = check.html_content(rendered)
         self.assertEqual(check.fragment_errors(content.references, content.ids), [])
-        self.assertTrue(any(reference.startswith("#") for reference in content.references))
 
     def test_api_heading_prefix_is_normalised(self) -> None:
         api = '<h2><a id="user-content-what-i-build" class="anchor" href="#what-i-build"></a>What I build</h2>'
@@ -292,7 +291,7 @@ class PreviewTests(unittest.TestCase):
             self.assertEqual(result.returncode, 0, result.stderr)
             self.assertIn("offline subset", result.stdout)
             text = output.read_text(encoding="utf-8")
-            self.assertIn('<h2 id="what-i-build">', text)
+            self.assertIn('<h1 id="abhishek-vishwakarma">', text)
             self.assertIn('class="theme-switch"', text)
 
 

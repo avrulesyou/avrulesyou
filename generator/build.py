@@ -11,18 +11,12 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import battlefield  # noqa: E402
-import cards  # noqa: E402
-import snake  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 
 RENDERERS = {
-    "wanted": cards.render_wanted,
-    "bingo": cards.render_bingo,
-    "seals": cards.render_seals,
     "battlefield": battlefield.render_battlefield,
-    "snake": snake.render_snake,
 }
 
 
