@@ -17,7 +17,7 @@ from theme import AKATSUKI as AK, STRAW_HAT as SH, MODES, FONT_MONO, FONT_BODY  
 W, H = 840, 70
 LINES = [
     ("sh", "I turn ambitious ideas into useful software."),
-    ("ak", "Full-stack developer · AI and data builder"),
+    ("ak", "AI Engineer · AI agents and LLM systems"),
     ("sh", "Exploring blockchain, mobile, and product systems."),
     ("ak", "Learning in public, building with purpose."),
 ]
